@@ -1,9 +1,9 @@
 # Euler's Method for Ordinary Differential Equations
 
 Group Members:
-Tiffany Rodriguez
-Anthony Raphael
-Xavier Baquero-Iglesias
+* Tiffany Rodriguez
+* Anthony Raphael
+* Xavier Baquero-Iglesias
 
 ## 1. Abstract
 
