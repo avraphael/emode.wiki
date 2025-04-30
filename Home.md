@@ -35,7 +35,7 @@ This is an approximation of the solution curve at x=1.5, or f(1.5)1.25. Repeatin
 
 $$m_1=f'(1.5)=0.408$$
 
-$$f(x) = \sqrt[3]{2x} + \sqrt{x-2}$$
+$$\lim_{x \to 0^+} \dfrac{1}{x} = \infty$$
 
 y1=0.408x+0.638
 y2=0.408(2)+0.638=1.454
