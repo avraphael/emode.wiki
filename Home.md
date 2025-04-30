@@ -80,4 +80,13 @@ The pseudocode for our Euler’s method algorithm is:
 Important note: 
 The initial program used SymPy’s parse_expr function to convert the differential equation, which was input as a string via terminal, into an expression type suitable for symbolic calculations with SymPy and SciPy. When the web-based frontend was implemented, parse_expr was replaced with parse_latex, as the input differential equation is now typed in $\LaTeX$ syntax and must be parsed differently than a standard string expression.
 
+## 6. Discussion 
+Given a first-order differential equation and various other inputs, the EMODE program can successfully produce a table of values for both the numerical and analytical solution (if one exists). It works well, as the program is able to translate string inputs into mathematical expressions. However, implementing this feature took a fair amount of trial and error. In general, the numerical solutions become more accurate when the step size is reduced. However, the absolute and relative errors tend to become larger as the program iterates away from the initial condition. This behavior is also expected when computing Euler’s Method by hand.
+
+## 7. Conclusion
+Being able to calculate numerical solutions is extremely important in real-life scenarios, especially in engineering contexts. Having a user-friendly application such as ours is good for end users, who may not have the time to make all of the computations by hand. Additionally, doing everything manually on paper may result in mathematical errors, which is not the case when solving differential equations using our program. 
+
+Developing this project helped improve our skills in various areas. For example, we became more familiar with the various packages available for Python, including SymPy and Flask. Additionally, we sharpened our project management skills, as the code base was developed dynamically between the three of us. In order to organize everything, we used GitHub, which contains a repository for the source code, in addition to update history and other features. 
+
+In the future, we could expand the program to include other methods of numerically solving differential equations, such as Runge-Kutta methods. We would also like to reimplement the solution and approximation curve graphing feature that was removed when the frontend was added. Incorporating an interactive version into the web UI that allows for dynamic scaling and individual point differentiation on mouseover (i.e. similar to Desmos) would be the next step in the development of EMODE.
 
