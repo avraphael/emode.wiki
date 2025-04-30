@@ -33,7 +33,8 @@ y1=0.408x+0.638
 y2=0.408(2)+0.638=1.454
 So f(2)1.454. The process can be generalized into the equation 
 
-$$y_{n+1}=y_n+f'(x_n)h$$
+$$y_{n+1}=y_n+f'(x_n)h$$ \
+$$f^\prime$$ \
 
 
 
