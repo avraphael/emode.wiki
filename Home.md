@@ -69,13 +69,13 @@ The pseudocode for our Euler’s method algorithm is:
 4. Parse the input for f’(x) into a SymPy expression
 5. While current repetition < n:
    - if current repetition == 0:
-        x_i = x0
-1. y_i = y0
-1. y_n = y_i + h * f’(x).subs(x, x0)
-1. x_n = x_0 + h
-1. Print current repetition, y_1, x_1
-1. y_0 = y_1
-1. x_0 = x_1
+       - x_i = x0
+       - y_i = y0
+6. y_n = y_i + h * f’(x).subs(x, x0)
+7. x_n = x_0 + h
+8. Print current repetition, y_1, x_1
+9. y_0 = y_1
+10. x_0 = x_1
 
 Important note: 
 The initial program used SymPy’s parse_expr function to convert the differential equation, which was input as a string via terminal, into an expression type suitable for symbolic calculations with SymPy and SciPy. When the web-based frontend was implemented, parse_expr was replaced with parse_latex, as the input differential equation is now typed in $\LaTeX$ syntax and must be parsed differently than a standard string expression.
