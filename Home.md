@@ -7,11 +7,37 @@ Group Members:
 
 ## 1. Abstract
 
-This project is a Python program that implements Euler’s Method to numerically solve ordinary differential equations (ODEs). The program hosts a web application that takes a first-order ODE, an initial condition, step size, and a final point as inputs. The UI is able to render input ODEs in LaTeX, increasing ease-of-use and opening the program to users without knowledge of SymPy’s syntax. Using SymPy, the ODE is parsed and converted into a numerical function. NumPy is used to efficiently iterate through Euler’s approximation process, and iterations are stored as nodes in a LinkedList structure. The program outputs a table of computed values and a graphical comparison of the approximation and numerical solution using Matplotlib. This implementation aims to provide an easy-to-use and flexible approach for approximating solutions to differential equations in a variety of applications, including science and engineering, especially for users with little software engineering experience.¶
+This project is a Python program that implements Euler’s Method to numerically solve ordinary differential equations (ODEs). The program hosts a web application that takes a first-order ODE, an initial condition, step size, and a final point as inputs. The UI is able to render input ODEs in LaTeX, increasing ease-of-use and opening the program to users without knowledge of SymPy’s syntax. Using SymPy, the ODE is parsed and converted into a numerical function. NumPy is used to efficiently iterate through Euler’s approximation process, and iterations are stored as nodes in a LinkedList structure. The program outputs a table of computed values and a graphical comparison of the approximation and numerical solution using Matplotlib. This implementation aims to provide an easy-to-use and flexible approach for approximating solutions to differential equations in a variety of applications, including science and engineering, especially for users with little software engineering experience.
 
 ## 2. Introduction
 
+This project was motivated by a desire to create an accessible interface for computational analysis of ODEs using Euler’s Method. It provides a method of obtaining approximations to first order equations in situations where an explicit analytical solution may not exist. This program would be useful to STEM professionals in fields that regularly deal with first-order ODEs, such as the many branches of engineering, and that have a need for a program to evaluate their mathematical models.
+
+
 ## 3. Background
+
+The program utilizes Euler’s method to approximate solutions to a first order differential equation with given initial conditions.
+The numerical procedure for Euler’s method is as follows:
+Given a first order differential equation and an initial condition, the tangent slope of the curve at the initial point can be computed. Moving along the tangent line by a small step gives an approximated point close to the solution curve, at which the tangent slope can again be found. This process is repeated until the desired point is reached.  
+For example, consider the differential equation f'(x)=1/2x. If we are given that f(1)=1, then we calculate the slope of the solution f(x) at x=1 to be
+m0=f'(1)=12
+The tangent line at x=1 is then
+y0=12x+12
+Moving along the tangent line with a step size of h=0.5 yields the point
+y1=12(1.5)+12=1.25
+This is an approximation of the solution curve at x=1.5, or f(1.5)1.25. Repeating the previous steps yields:
+m1=f'(1.5)=0.408
+y1=0.408x+0.638
+y2=0.408(2)+0.638=1.454
+So f(2)1.454. The process can be generalized into the equation 
+yn+1=yn+f'(xn)h
+
+$$ y_(n+1) $$
+
+
+
+Repeating this process indefinitely will yield solution curve approximations of any first-order differential equation. Smaller step sizes lower the error of the approximation but increase the number of necessary repetitions. For more accurate approximations, the brute-force power of computational technology is required; thousands of these calculations can be completed within a minute by an optimized Python program, so step sizes on the order of thousandths of a unit can be used for extreme accuracy.
+
 
 ## 4. Methodology
 ### 4.1 Computational Tools
