@@ -32,7 +32,9 @@ m1=f'(1.5)=0.408
 y1=0.408x+0.638
 y2=0.408(2)+0.638=1.454
 So f(2)1.454. The process can be generalized into the equation 
+
 $$y_{n+1}=y_n+f'(x_n)h$$ \
+
 Repeating this process indefinitely will yield solution curve approximations of any first-order differential equation. Smaller step sizes lower the error of the approximation but increase the number of necessary repetitions. For more accurate approximations, the brute-force power of computational technology is required; thousands of these calculations can be completed within a minute by an optimized Python program, so step sizes on the order of thousandths of a unit can be used for extreme accuracy.
 
 
