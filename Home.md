@@ -57,7 +57,8 @@ Repeating this process indefinitely will yield solution curve approximations of 
 
 ### 4.2 Workflow
 
-![](https://keep.google.com/u/0/media/v2/1rmYFIB1QLPqrtjMkTO6qUNXxIZbP_j_uHnIRMKfFyKwRSnWDW_34OrNEtL6sXuE/1fmc1t0F_oGUdQ7uQFI_tuWxykhiKISG7HkxHQqMSWbSSBiwq5HN50cbhbP4sH7k?accept=image%2Fgif%2Cimage%2Fjpeg%2Cimage%2Fjpg%2Cimage%2Fpng%2Caudio%2Faac&sz=1501)
+![workflow](https://github.com/user-attachments/assets/aa455896-cb59-480e-ab7d-01b26d445a40)
+
 
 ### 4.3 Algorithms
 
