@@ -103,3 +103,17 @@ SymPy 1.14.0 Documentation. https://docs.sympy.org/latest/index.html. Accessed 3
 
 Zill, Dennis G. A First Course in Differential Equations with Modeling Applications. Cengage Learning, 2018. Accessed 1 Apr. 2025.
 
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-0c3d71cc-7fff-41a0-0dd4-e66bfa74e02d"><div dir="ltr" style="margin-left:-39.75pt;" align="left">
+EMODE Solution Approximation Data and Graphs
+--
+Example | Data Table | Solution and Approximation Graphs
+  |   |  
+  |   |  
+  |   |  
+  |   |  
+
+</div></b><!--EndFragment-->
+</body>
+</html>
