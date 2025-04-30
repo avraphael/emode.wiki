@@ -90,3 +90,16 @@ Developing this project helped improve our skills in various areas. For example,
 
 In the future, we could expand the program to include other methods of numerically solving differential equations, such as Runge-Kutta methods. We would also like to reimplement the solution and approximation curve graphing feature that was removed when the frontend was added. Incorporating an interactive version into the web UI that allows for dynamic scaling and individual point differentiation on mouseover (i.e. similar to Desmos) would be the next step in the development of EMODE.
 
+## 8. Code Appendix
+Demonstration video: https://drive.google.com/file/d/1OSejPT2Me1NkV6ReV2Q_SDGX3mlYz4Gj/view?resourcekey
+
+## 9. References
+
+“A Computer Science Portal for Geeks.” GeeksforGeeks, www.geeksforgeeks.org/. Accessed 31 Mar. 2025.
+
+“Pauls Online Math Notes.” Pauls Online Math Notes, tutorial.math.lamar.edu/. Accessed 01 Apr. 2025.
+
+SymPy 1.14.0 Documentation. https://docs.sympy.org/latest/index.html. Accessed 30 Apr. 2025.
+
+Zill, Dennis G. A First Course in Differential Equations with Modeling Applications. Cengage Learning, 2018. Accessed 1 Apr. 2025.
+
