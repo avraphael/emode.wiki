@@ -62,5 +62,22 @@ Repeating this process indefinitely will yield solution curve approximations of 
 
 ### 4.3 Algorithms
 
+The pseudocode for our Euler’s method algorithm is:
+1. Gather necessary input: f’(x), y_0, x_0, h, and x_f
+2. Find number of repetitions: n = (x_f ⎼ x_0) / h
+3. Round n up to next integer if needed
+4. Parse the input for f’(x) into a SymPy expression
+5. While current repetition < n:
+     i. if current repetition == 0:
+        x_i = x0
+1. y_i = y0
+1. y_n = y_i + h * f’(x).subs(x, x0)
+1. x_n = x_0 + h
+1. Print current repetition, y_1, x_1
+1. y_0 = y_1
+1. x_0 = x_1
+
+Important note: 
+The initial program used SymPy’s parse_expr function to convert the differential equation, which was input as a string via terminal, into an expression type suitable for symbolic calculations with SymPy and SciPy. When the web-based frontend was implemented, parse_expr was replaced with parse_latex, as the input differential equation is now typed in $\LaTeX$ syntax and must be parsed differently than a standard string expression.
 
 
