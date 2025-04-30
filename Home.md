@@ -24,11 +24,19 @@ For example, consider the differential equation $f^\prime\left(x\right)=\frac{1}
 $$m_0=f'\left(1\right)=\frac{1}{2}$$
 
 The tangent line at $x=1$ is then
+
 $$y_0=12x+12$$
-Moving along the tangent line with a step size of h=0.5 yields the point
-y1=12(1.5)+12=1.25
+
+Moving along the tangent line with a step size of $h=0.5$ yields the point
+
+$$y_1=12(1.5)+12=1.25$$
+
 This is an approximation of the solution curve at x=1.5, or f(1.5)1.25. Repeating the previous steps yields:
-m1=f'(1.5)=0.408
+
+$$m_1=f'(1.5)=0.408$$
+
+$$f(x) = \sqrt[3]{2x} + \sqrt{x-2}$$
+
 y1=0.408x+0.638
 y2=0.408(2)+0.638=1.454
 So f(2)1.454. The process can be generalized into the equation 
