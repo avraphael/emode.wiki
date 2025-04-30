@@ -19,7 +19,7 @@ This project was motivated by a desire to create an accessible interface for com
 The program utilizes Euler’s method to approximate solutions to a first order differential equation with given initial conditions.
 The numerical procedure for Euler’s method is as follows:
 Given a first order differential equation and an initial condition, the tangent slope of the curve at the initial point can be computed. Moving along the tangent line by a small step gives an approximated point close to the solution curve, at which the tangent slope can again be found. This process is repeated until the desired point is reached.  
-For example, consider the differential equation $`f'\left(x\right)=\frac{1}{2\sqrt{x}}`$ . If we are given that $f(1)=1$, then we calculate the slope of the solution $f(x)$ at $x=1$ to be
+For example, consider the differential equation $f^\prime\left(x\right)=\frac{1}{2\sqrt{x}}$ . If we are given that $f(1)=1$, then we calculate the slope of the solution $f(x)$ at $x=1$ to be
 
 $$m_0=f'\left(1\right)=\frac{1}{2}$$
 
