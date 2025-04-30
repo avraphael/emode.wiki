@@ -31,7 +31,7 @@ Moving along the tangent line with a step size of $h=0.5$ yields the point
 
 $$y_1=12(1.5)+12=1.25$$
 
-This is an approximation of the solution curve at x=1.5, or f(1.5)1.25. Repeating the previous steps yields:
+This is an approximation of the solution curve at $x=1.5$, or $f(1.5) \approx 1.25$. Repeating the previous steps yields:
 
 $$m_1=f'(1.5)=0.408$$
 
@@ -48,7 +48,17 @@ Repeating this process indefinitely will yield solution curve approximations of 
 
 ## 4. Methodology
 ### 4.1 Computational Tools
+
+* NumPy - package for dealing with numerical math. Useful for numerically evaluating expressions.
+* SymPy - package for dealing with symbolic math. Useful for converting string expressions into mathematical expressions.
+* SciPy - using to find the analytical solution, if possible, using ‘solve_ivp()’.
+* matplotlib - used to create visualization of numerical vs. analytical solution.
+* Flask - used to create a front-end/UI for the program.
+
 ### 4.2 Workflow
+
+https://keep.google.com/u/0/media/v2/1rmYFIB1QLPqrtjMkTO6qUNXxIZbP_j_uHnIRMKfFyKwRSnWDW_34OrNEtL6sXuE/1fmc1t0F_oGUdQ7uQFI_tuWxykhiKISG7HkxHQqMSWbSSBiwq5HN50cbhbP4sH7k?accept=image%2Fgif%2Cimage%2Fjpeg%2Cimage%2Fjpg%2Cimage%2Fpng%2Caudio%2Faac&sz=1501
+
 ### 4.3 Algorithms
 
 
