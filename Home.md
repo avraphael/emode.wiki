@@ -68,7 +68,7 @@ The pseudocode for our Euler’s method algorithm is:
 3. Round n up to next integer if needed
 4. Parse the input for f’(x) into a SymPy expression
 5. While current repetition < n:
-    i. if current repetition == 0:
+   -if current repetition == 0:
         x_i = x0
 1. y_i = y0
 1. y_n = y_i + h * f’(x).subs(x, x0)
